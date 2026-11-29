@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zaterdag 28 november 2026',
-  updatedAt: '28-11-2026, 07:12',
+  dateLabel: 'Zondag 29 november 2026',
+  updatedAt: '29-11-2026, 07:12',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '10:00–18:00 (t/m 29 nov)', title: 'Smaak van de Winter — Italiaanse markt', loc: 'Grote Kerk', tag: 'Markt', highlight: true },
-        { time: '11:00–17:00 (t/m 29 nov)', title: 'Pop-up kerstmarkt', loc: 'Hotel De Plesman', tag: 'Markt' },
+        { time: 'laatste dag', title: 'Smaak van de Winter — Italiaanse markt', loc: 'Grote Kerk', tag: 'Markt', highlight: true },
+        { time: '16:00', title: 'Percossa — "Bommetje!"', loc: 'Koninklijke Schouwburg', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '10:00–16:00', title: 'Traditionele Duitse Kerstmarkt', loc: 'Duitse Kerk', tag: 'Markt', highlight: true },
-        { time: 'vandaag', title: 'BLØF', loc: 'Rotterdam Ahoy', tag: 'Muziek' },
+        { time: 'vandaag', title: 'De Mega Sint Show 2026', loc: 'Rotterdam', tag: 'Familie', highlight: true },
+        { time: '15:30', title: 'Jong Metropole & Jeangu Macrooy', loc: 'LantarenVenster', tag: 'Muziek' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'vandaag', title: 'Katwijkse Winterfair', loc: 'Katwijk', tag: 'Markt', highlight: true },
-        { time: 'vandaag', title: 'Wintermarkt', loc: 'Krimpen aan de Lek', tag: 'Markt' },
+        { time: 'met Sinterklaasbrunch', title: 'De Stad van Sint — Pietendiploma en pepernoten', loc: 'Museumpark Archeon, Alphen aan den Rijn', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Museum Prinsenhof — verhaal van Willem van Oranje', loc: 'Delft', tag: 'Expositie' },
       ],
     },
   ],
   sources: [
-    { label: 'smaakvandewinter.nl', url: 'https://www.smaakvandewinter.nl/expo/' },
-    { label: 'dehavenloods.nl — agenda', url: 'https://www.dehavenloods.nl/agenda/evenement' },
-    { label: 'marktenmeer.nl — kerstmarkten Zuid-Holland', url: 'https://marktenmeer.nl/kerstmarkten-in-zuid-holland/' },
+    { label: 'grote-kerk.nl — agenda', url: 'https://www.grote-kerk.nl/bezoek/evenementenagenda' },
+    { label: 'uitrotterdam.com — dit weekend', url: 'https://uitrotterdam.com/dit-weekend-in-rotterdam/' },
+    { label: 'archeon.nl — De Stad van Sint', url: 'https://www.archeon.nl/en/events/the-city-of-sint.html' },
   ],
 };
