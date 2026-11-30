@@ -1,5 +1,5 @@
 // Vercel Serverless Function — levert een RSS 2.0-feed van het samengevoegde,
-// ontdubbelde en opgeschoonde nieuws (NOS + NU.nl), plus handgekozen aanbevelingen.
+// ontdubbelde en opgeschoonde nieuws (NOS), plus handgekozen aanbevelingen.
 // Optioneel filteren op bron: /api/rss?source=NOS
 import { fetchArticles, withRecommendations } from '../lib/feeds.js';
 
@@ -60,7 +60,7 @@ export default async function handler(req, res) {
       '    <title>' + title + '</title>\n' +
       '    <link>' + SITE + '/</link>\n' +
       '    <atom:link href="' + xmlEscape(selfUrl) + '" rel="self" type="application/rss+xml" />\n' +
-      '    <description>Samengevoegd, ontdubbeld en opgeschoond nieuws van NOS en NU.nl, met handgekozen aanbevelingen (geopolitiek &amp; tech/AI).</description>\n' +
+      '    <description>Samengevoegd, ontdubbeld en opgeschoond nieuws van NOS, met handgekozen aanbevelingen (geopolitiek &amp; tech/AI).</description>\n' +
       '    <language>nl-nl</language>\n' +
       '    <lastBuildDate>' + now + '</lastBuildDate>\n' +
       items + '\n' +
