@@ -1,5 +1,5 @@
 // Vercel Serverless Function — levert het nieuws voor de site.
-import { fetchArticles, withRecommendations } from '../lib/feeds.js';
+import { fetchArticles, withRecommendations, translateHeadlinesToDutch } from '../lib/feeds.js';
 
 export default async function handler(req, res) {
   res.setHeader('Access-Control-Allow-Origin', '*');
@@ -23,8 +23,12 @@ export default async function handler(req, res) {
     // Handgekozen aanbevelingen toevoegen (omzeilen het versheidsfilter hierboven).
     articles = withRecommendations(articles, 5);
 
-    // rawTitle/categories/sortDate zijn intern; niet meesturen naar de site.
-    const out = articles.map(({ rawTitle, categories, sortDate, ...rest }) => rest);
+    // Koppen van anderstalige bronnen naar het Nederlands vertalen (valt veilig
+    // terug op de Engelse kop). Edge-cache beperkt dit tot ±1 aanroep per 5 min.
+    articles = await translateHeadlinesToDutch(articles);
+
+    // rawTitle/categories/sortDate/foreign zijn intern; niet meesturen naar de site.
+    const out = articles.map(({ rawTitle, categories, sortDate, foreign, ...rest }) => rest);
     res.status(200).json(out);
   } catch (error) {
     console.error('Error:', error);
