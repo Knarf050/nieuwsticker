@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zondag 29 november 2026',
-  updatedAt: '29-11-2026, 07:12',
+  dateLabel: 'Maandag 30 november 2026',
+  updatedAt: '30-11-2026, 07:12',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'laatste dag', title: 'Smaak van de Winter — Italiaanse markt', loc: 'Grote Kerk', tag: 'Markt', highlight: true },
-        { time: '16:00', title: 'Percossa — "Bommetje!"', loc: 'Koninklijke Schouwburg', tag: 'Familie' },
+        { time: 'vandaag', title: 'DakhaBrakha', loc: 'PAARD', tag: 'Muziek', highlight: true },
+        { time: 'opent vandaag (t/m 18 dec)', title: 'Maquette "Stad van de Toekomst"', loc: 'Atrium City Hall', tag: 'Expositie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vandaag', title: 'De Mega Sint Show 2026', loc: 'Rotterdam', tag: 'Familie', highlight: true },
-        { time: '15:30', title: 'Jong Metropole & Jeangu Macrooy', loc: 'LantarenVenster', tag: 'Muziek' },
+        { time: 'vandaag', title: 'Harry Femer', loc: 'BIRD', tag: 'Muziek', highlight: true },
+        { time: 'doorlopend (t/m 29 mrt 2027)', title: 'Marisol — overzichtstentoonstelling', loc: 'Depot Boijmans Van Beuningen', tag: 'Expositie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'met Sinterklaasbrunch', title: 'De Stad van Sint — Pietendiploma en pepernoten', loc: 'Museumpark Archeon, Alphen aan den Rijn', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Museum Prinsenhof — verhaal van Willem van Oranje', loc: 'Delft', tag: 'Expositie' },
+        { time: 'doorlopend (t/m 31 dec)', title: '"Dutch Classics" — expositie', loc: 'Oude Kerk, Delft', tag: 'Expositie', highlight: true },
+        { time: 'doorlopend', title: 'TU Delft Science Centre', loc: 'Delft — techniekstudio\'s voor kinderen', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'grote-kerk.nl — agenda', url: 'https://www.grote-kerk.nl/bezoek/evenementenagenda' },
-    { label: 'uitrotterdam.com — dit weekend', url: 'https://uitrotterdam.com/dit-weekend-in-rotterdam/' },
-    { label: 'archeon.nl — De Stad van Sint', url: 'https://www.archeon.nl/en/events/the-city-of-sint.html' },
+    { label: 'uitdenhaag.net — agenda', url: 'https://uitdenhaag.net/' },
+    { label: 'songkick.com — Rotterdam', url: 'https://www.songkick.com/metro-areas/31405-netherlands-rotterdam' },
+    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/uitgaan' },
   ],
 };
