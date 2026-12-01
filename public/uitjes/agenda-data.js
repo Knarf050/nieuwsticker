@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Maandag 30 november 2026',
-  updatedAt: '30-11-2026, 07:12',
+  dateLabel: 'Dinsdag 1 december 2026',
+  updatedAt: '01-12-2026, 07:12',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'vandaag', title: 'DakhaBrakha', loc: 'PAARD', tag: 'Muziek', highlight: true },
-        { time: 'opent vandaag (t/m 18 dec)', title: 'Maquette "Stad van de Toekomst"', loc: 'Atrium City Hall', tag: 'Expositie' },
+        { time: '20:00', title: 'De 4 Jaargetijden — ballet', loc: 'AFAS Circustheater', tag: 'Theater', highlight: true },
+        { time: 'doorlopend', title: 'Raquel Maulwurf & Mesdag — expositie', loc: 'Museum Panorama Mesdag', tag: 'Expositie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vandaag', title: 'Harry Femer', loc: 'BIRD', tag: 'Muziek', highlight: true },
-        { time: 'doorlopend (t/m 29 mrt 2027)', title: 'Marisol — overzichtstentoonstelling', loc: 'Depot Boijmans Van Beuningen', tag: 'Expositie' },
+        { time: 'opent vandaag (t/m 28 feb)', title: 'Winterwijck — schaatsen en winterspelen', loc: 'Plaswijckpark', tag: 'Familie', highlight: true },
+        { time: 'vandaag', title: 'Pietenspeurtocht', loc: 'Stadsparken en -bossen', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend (t/m 31 dec)', title: '"Dutch Classics" — expositie', loc: 'Oude Kerk, Delft', tag: 'Expositie', highlight: true },
-        { time: 'doorlopend', title: 'TU Delft Science Centre', loc: 'Delft — techniekstudio\'s voor kinderen', tag: 'Familie' },
+        { time: 'doorlopend', title: 'TU Delft Science Centre', loc: 'Delft — techniekstudio\'s voor kinderen', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Museum Prinsenhof — verhaal van Willem van Oranje', loc: 'Delft', tag: 'Expositie' },
       ],
     },
   ],
   sources: [
-    { label: 'uitdenhaag.net — agenda', url: 'https://uitdenhaag.net/' },
-    { label: 'songkick.com — Rotterdam', url: 'https://www.songkick.com/metro-areas/31405-netherlands-rotterdam' },
-    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/uitgaan' },
+    { label: 'podiuminfo.nl — Den Haag', url: 'https://www.podiuminfo.nl/concertagenda/zuid-holland/den-haag/' },
+    { label: 'winterwonderlandrotterdam.nl', url: 'https://www.winterwonderlandrotterdam.nl/' },
+    { label: 'dagjeweg.nl — Zuid-Holland kerstmarkten', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/kerstmarkten' },
   ],
 };
