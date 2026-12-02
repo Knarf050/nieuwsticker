@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Dinsdag 1 december 2026',
-  updatedAt: '01-12-2026, 07:12',
+  dateLabel: 'Woensdag 2 december 2026',
+  updatedAt: '02-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '20:00', title: 'De 4 Jaargetijden — ballet', loc: 'AFAS Circustheater', tag: 'Theater', highlight: true },
-        { time: 'doorlopend', title: 'Raquel Maulwurf & Mesdag — expositie', loc: 'Museum Panorama Mesdag', tag: 'Expositie' },
+        { time: '20:15', title: 'Música Callada — klassiek concert', loc: 'Amare, Nieuwe Kerk', tag: 'Concert', highlight: true },
+        { time: '20:00', title: 'Rogier Bak — stand-up', loc: 'Diligentia', tag: 'Comedy' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'opent vandaag (t/m 28 feb)', title: 'Winterwijck — schaatsen en winterspelen', loc: 'Plaswijckpark', tag: 'Familie', highlight: true },
-        { time: 'vandaag', title: 'Pietenspeurtocht', loc: 'Stadsparken en -bossen', tag: 'Familie' },
+        { time: '13:00–15:00', title: 'Code Tour Rotterdam — voor kinderen 8-14 jaar', loc: 'Centrale Bibliotheek', tag: 'Familie', highlight: true },
+        { time: '19:00', title: 'WielerZesdaagse — wedstrijdavond', loc: 'Ahoy', tag: 'Sport' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'TU Delft Science Centre', loc: 'Delft — techniekstudio\'s voor kinderen', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Museum Prinsenhof — verhaal van Willem van Oranje', loc: 'Delft', tag: 'Expositie' },
+        { time: 'laatste dag', title: 'Huis van Sinterklaas', loc: 'Leiden', tag: 'Familie', highlight: true },
+        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'podiuminfo.nl — Den Haag', url: 'https://www.podiuminfo.nl/concertagenda/zuid-holland/den-haag/' },
-    { label: 'winterwonderlandrotterdam.nl', url: 'https://www.winterwonderlandrotterdam.nl/' },
-    { label: 'dagjeweg.nl — Zuid-Holland kerstmarkten', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/kerstmarkten' },
+    { label: 'denhaag.com — agenda', url: 'https://denhaag.com/en/calendar' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
+    { label: 'dagjeweg.nl — Zuid-Holland bezienswaardigheden', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/bezienswaardigheden' },
   ],
 };
