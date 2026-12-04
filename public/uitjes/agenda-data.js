@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Donderdag 3 december 2026',
-  updatedAt: '03-12-2026, 07:10',
+  dateLabel: 'Vrijdag 4 december 2026',
+  updatedAt: '04-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'opent vandaag, 12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie', highlight: true },
-        { time: '19:15', title: 'Prathibha: Talent Unveiled — ballet', loc: 'Korzo', tag: 'Theater' },
+        { time: '20:15', title: 'Berlioz — Symphonie fantastique', loc: 'Amare, Concertzaal', tag: 'Concert', highlight: true },
+        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'doorlopend (t/m 5 dec)', title: 'WielerZesdaagse Rotterdam', loc: 'Ahoy', tag: 'Sport', highlight: true },
-        { time: 'laatste dag', title: 'IN THE BRAIN — Shechter II', loc: 'TR25 Schouwburg', tag: 'Theater' },
+        { time: 'vanavond', title: 'Jandino — jubileumshow bij WielerZesdaagse', loc: 'Ahoy', tag: 'Show', highlight: true },
+        { time: '20:00–22:00', title: 'Evita', loc: 'Nieuwe Luxor', tag: 'Theater' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'TU Delft Science Centre', loc: 'Delft — techniekstudio\'s voor kinderen', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Koninklijke Porceleyne Fles — rondleiding aardewerkfabriek', loc: 'Delft', tag: 'Familie', highlight: true },
+        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
       ],
     },
   ],
   sources: [
     { label: 'thehagueonline.com — 2026 Calendar', url: 'https://thehagueonline.com/2026-calendar/' },
-    { label: 'rotterdam.info — agenda', url: 'https://www.rotterdam.info/en/visit/finder-events' },
-    { label: 'parkvergelijker.nl — kerstmarkten Zuid-Holland', url: 'https://www.parkvergelijker.nl/blog/leukste-kerstmarkten-zuid-holland' },
+    { label: 'uitagendarotterdam.nl — theateragenda', url: 'https://www.uitagendarotterdam.nl/ontdek/theater-in-rotterdam/de-theater-agenda-van-rotterdam/' },
+    { label: 'ahoyexclusive.nl — agenda', url: 'https://www.ahoyexclusive.nl/agenda' },
   ],
 };
