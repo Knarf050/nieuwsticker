@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Vrijdag 4 december 2026',
-  updatedAt: '04-12-2026, 07:10',
+  dateLabel: 'Zaterdag 5 december 2026',
+  updatedAt: '05-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '20:15', title: 'Berlioz — Symphonie fantastique', loc: 'Amare, Concertzaal', tag: 'Concert', highlight: true },
-        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
+        { time: 'hele dag', title: 'Dansen met Pieten, kruidnoten bakken & Sinterklaas ontmoeten', loc: '\'t Geertje', tag: 'Familie', highlight: true },
+        { time: '09:00', title: 'Sinterklaaseditie parkrun', loc: 'Zuiderpark', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vanavond', title: 'Jandino — jubileumshow bij WielerZesdaagse', loc: 'Ahoy', tag: 'Show', highlight: true },
-        { time: '20:00–22:00', title: 'Evita', loc: 'Nieuwe Luxor', tag: 'Theater' },
+        { time: '11:00, 13:00 & 15:00', title: 'Sinterklaas in Walhalla: Sint Salabim!', loc: 'Walhalla', tag: 'Familie', highlight: true },
+        { time: 't/m 6 dec', title: 'Pietenspeurtocht', loc: 'Het Park & Kralingse Bos', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Koninklijke Porceleyne Fles — rondleiding aardewerkfabriek', loc: 'Delft', tag: 'Familie', highlight: true },
-        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Archeon — De Stad van Sint', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
+        { time: 'laatste dag', title: 'Sinterklaas slaapt in het museum', loc: 'Nederlands Zilvermuseum, Schoonhoven', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'thehagueonline.com — 2026 Calendar', url: 'https://thehagueonline.com/2026-calendar/' },
-    { label: 'uitagendarotterdam.nl — theateragenda', url: 'https://www.uitagendarotterdam.nl/ontdek/theater-in-rotterdam/de-theater-agenda-van-rotterdam/' },
-    { label: 'ahoyexclusive.nl — agenda', url: 'https://www.ahoyexclusive.nl/agenda' },
+    { label: 'kidsproof.nl — Den Haag sinterklaas', url: 'https://www.kidsproof.nl/denhaag/uitjes/sinterklaas/' },
+    { label: 'dagjeweg.nl — Rotterdam 5 december', url: 'https://www.dagjeweg.nl/kalender/rotterdam/5-december-2026' },
+    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zoeken/5-december-2025' },
   ],
 };
