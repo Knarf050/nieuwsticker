@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zaterdag 5 december 2026',
-  updatedAt: '05-12-2026, 07:10',
+  dateLabel: 'Zondag 6 december 2026',
+  updatedAt: '06-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'hele dag', title: 'Dansen met Pieten, kruidnoten bakken & Sinterklaas ontmoeten', loc: '\'t Geertje', tag: 'Familie', highlight: true },
-        { time: '09:00', title: 'Sinterklaaseditie parkrun', loc: 'Zuiderpark', tag: 'Familie' },
+        { time: 'hele dag', title: 'Sinterklaasspeurtocht met Parkjacht — zoek de 8 vermiste Pieten', loc: 'Haags park', tag: 'Familie', highlight: true },
+        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '11:00, 13:00 & 15:00', title: 'Sinterklaas in Walhalla: Sint Salabim!', loc: 'Walhalla', tag: 'Familie', highlight: true },
-        { time: 't/m 6 dec', title: 'Pietenspeurtocht', loc: 'Het Park & Kralingse Bos', tag: 'Familie' },
+        { time: 'doorlopend', title: 'We Stick Together — met tijdelijke Kids Club', loc: 'TENT', tag: 'Familie', highlight: true },
+        { time: 'laatste dag', title: 'Pietenspeurtocht (3-7 jaar)', loc: 'Stadsparken', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Archeon — De Stad van Sint', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
-        { time: 'laatste dag', title: 'Sinterklaas slaapt in het museum', loc: 'Nederlands Zilvermuseum, Schoonhoven', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Royal Delft Experience — productieproces Delfts blauw', loc: 'Delft', tag: 'Familie', highlight: true },
+        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
       ],
     },
   ],
   sources: [
     { label: 'kidsproof.nl — Den Haag sinterklaas', url: 'https://www.kidsproof.nl/denhaag/uitjes/sinterklaas/' },
-    { label: 'dagjeweg.nl — Rotterdam 5 december', url: 'https://www.dagjeweg.nl/kalender/rotterdam/5-december-2026' },
-    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zoeken/5-december-2025' },
+    { label: 'oazis.app — We Stick Together Rotterdam', url: 'https://oazis.app/en/event/we-stick-together-rotterdam-2026-12-06' },
+    { label: 'anwb.nl — dagje uit Zuid-Holland', url: 'https://www.anwb.nl/eropuit/dagje-uit/nederland/zuid-holland' },
   ],
 };
