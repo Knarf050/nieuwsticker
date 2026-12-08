@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Maandag 7 december 2026',
-  updatedAt: '07-12-2026, 07:10',
+  dateLabel: 'Dinsdag 8 december 2026',
+  updatedAt: '08-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'opent vandaag, 07:00–19:00 (t/m 6 jan)', title: 'Levende kerststal', loc: 'Atrium Den Haag', tag: 'Familie', highlight: true },
-        { time: '12:30', title: 'Lunchconcert — winnaars Prinses Christina Concours', loc: 'Amare, Nieuwe Kerk', tag: 'Concert' },
+        { time: 'doorlopend', title: 'Beleving aan Zee', loc: 'Scheveningen', tag: 'Familie', highlight: true },
+        { time: '20:00', title: 'Den Haag LachtCabaret', loc: 'Theater Dakota', tag: 'Comedy' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'doorlopend', title: 'Adventure City — klimparcours en touwbruggen', loc: 'Rotterdam', tag: 'Familie', highlight: true },
-        { time: 'vanavond', title: 'Jochem Myjer — cabaret', loc: 'Nieuwe Luxor Theater', tag: 'Theater' },
+        { time: 'vanavond', title: 'Nusantara Beat — concert', loc: 'BIRD', tag: 'Concert', highlight: true },
+        { time: 'middag', title: 'Dansactiviteit', loc: 'Centrale Bibliotheek', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Vermeer Centrum Delft', loc: 'Delft', tag: 'Expositie', highlight: true },
-        { time: 'doorlopend (t/m 31 dec)', title: 'Royal Delft Museum — tentoonstelling', loc: 'Delft', tag: 'Expositie' },
+        { time: '16:00–22:00', title: 'Lichtjesavond & Lichtjesmarkt', loc: 'Delft', tag: 'Familie', highlight: true },
+        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/zoeken/den-haag/7-december-2024' },
+    { label: 'dagjeweg.nl — Den Haag 8 december', url: 'https://www.dagjeweg.nl/kalender/den-haag/8-december-2026?page=6' },
     { label: 'podiuminfo.nl — Rotterdam', url: 'https://www.podiuminfo.nl/concertagenda/zuid-holland/rotterdam/' },
-    { label: 'dagjeweg.nl — Delft', url: 'https://www.dagjeweg.nl/zoeken/delft/7-december-2025' },
+    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zuid-holland/kinderen/8-december-2024' },
   ],
 };
