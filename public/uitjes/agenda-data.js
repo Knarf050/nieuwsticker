@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Dinsdag 8 december 2026',
-  updatedAt: '08-12-2026, 07:10',
+  dateLabel: 'Woensdag 9 december 2026',
+  updatedAt: '09-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'doorlopend', title: 'Beleving aan Zee', loc: 'Scheveningen', tag: 'Familie', highlight: true },
-        { time: '20:00', title: 'Den Haag LachtCabaret', loc: 'Theater Dakota', tag: 'Comedy' },
+        { time: 'winterse middag', title: 'Festival Laakse Lichtjes', loc: 'Bibliotheek Laakkwartier', tag: 'Familie', highlight: true },
+        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vanavond', title: 'Nusantara Beat — concert', loc: 'BIRD', tag: 'Concert', highlight: true },
-        { time: 'middag', title: 'Dansactiviteit', loc: 'Centrale Bibliotheek', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Winterfeest op Zuid — schaatsen en winterpret', loc: 'Rotterdam-Zuid', tag: 'Familie', highlight: true },
+        { time: '15:00–17:00', title: 'Kinder Wijkatelier — cadeaus inpakken', loc: 'Dokhuis', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: '16:00–22:00', title: 'Lichtjesavond & Lichtjesmarkt', loc: 'Delft', tag: 'Familie', highlight: true },
-        { time: '10:30–16:30', title: 'Kinderdijk — molens (t/m 31 dec)', loc: 'Kinderdijk', tag: 'Familie' },
+        { time: '18:00–22:00', title: 'Winterfair Caribbean Corner', loc: 'Zoetermeer', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Kerstboom uitgraven', loc: 'Kasteel Duivenvoorde, Voorschoten', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'dagjeweg.nl — Den Haag 8 december', url: 'https://www.dagjeweg.nl/kalender/den-haag/8-december-2026?page=6' },
-    { label: 'podiuminfo.nl — Rotterdam', url: 'https://www.podiuminfo.nl/concertagenda/zuid-holland/rotterdam/' },
-    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zuid-holland/kinderen/8-december-2024' },
+    { label: 'bibliotheekdenhaag.nl — activiteiten', url: 'https://www.bibliotheekdenhaag.nl/activiteiten/activiteiten.html' },
+    { label: 'dagjeweg.nl — Rotterdam', url: 'https://www.dagjeweg.nl/kalender/rotterdam/historie/9-december-2026' },
+    { label: 'marktenmeer.nl — Winterfair Zoetermeer', url: 'https://marktenmeer.nl/markt/winterfair-caribbean-corner-9-december-2026/' },
   ],
 };
