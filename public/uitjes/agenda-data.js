@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Woensdag 9 december 2026',
-  updatedAt: '09-12-2026, 07:10',
+  dateLabel: 'Donderdag 10 december 2026',
+  updatedAt: '10-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'winterse middag', title: 'Festival Laakse Lichtjes', loc: 'Bibliotheek Laakkwartier', tag: 'Familie', highlight: true },
-        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
+        { time: 'opent vandaag (t/m 3 jan)', title: 'Cirque du Soleil — \'Twas the Night Before...', loc: 'World Forum', tag: 'Familie', highlight: true },
+        { time: 'winterse activiteit', title: 'Kinderactiviteit in het Haagse Bos', loc: 'Haagse Bos', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'doorlopend', title: 'Winterfeest op Zuid — schaatsen en winterpret', loc: 'Rotterdam-Zuid', tag: 'Familie', highlight: true },
-        { time: '15:00–17:00', title: 'Kinder Wijkatelier — cadeaus inpakken', loc: 'Dokhuis', tag: 'Familie' },
+        { time: '10 t/m 14 dec', title: 'The Pianoman Live', loc: 'Ahoy', tag: 'Show', highlight: true },
+        { time: 'opent vandaag (t/m 28 feb)', title: 'Winterwijck — schaatsen en winterspelen', loc: 'Plaswijckpark', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: '18:00–22:00', title: 'Winterfair Caribbean Corner', loc: 'Zoetermeer', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Kerstboom uitgraven', loc: 'Kasteel Duivenvoorde, Voorschoten', tag: 'Familie' },
+        { time: 'opent vandaag (t/m 3 jan)', title: 'Dordtse Decemberdagen — verlichte binnenstad', loc: 'Dordrecht', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Kabouterpad', loc: 'Bentwoud, Benthuizen', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'bibliotheekdenhaag.nl — activiteiten', url: 'https://www.bibliotheekdenhaag.nl/activiteiten/activiteiten.html' },
-    { label: 'dagjeweg.nl — Rotterdam', url: 'https://www.dagjeweg.nl/kalender/rotterdam/historie/9-december-2026' },
-    { label: 'marktenmeer.nl — Winterfair Zoetermeer', url: 'https://marktenmeer.nl/markt/winterfair-caribbean-corner-9-december-2026/' },
+    { label: 'thehagueonline.com — 2026 Calendar', url: 'https://thehagueonline.com/2026-calendar/' },
+    { label: 'trekrond.nl — Rotterdam', url: 'https://trekrond.nl/plaats/zuid-holland/rotterdam/' },
+    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zoeken/10-december-2026' },
   ],
 };
