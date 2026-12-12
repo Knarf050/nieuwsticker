@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Vrijdag 11 december 2026',
-  updatedAt: '11-12-2026, 07:10',
+  dateLabel: 'Zaterdag 12 december 2026',
+  updatedAt: '12-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'avond', title: 'Dining on Ice — schaatsshow, eten & live muziek', loc: 'World Forum', tag: 'Familie', highlight: true },
-        { time: '11 & 12 dec', title: 'Lichtjesavonden — beklim de Haagse Toren', loc: 'Haagse Toren', tag: 'Familie' },
+        { time: 'vanaf 12:00', title: 'Winter Weimarkt', loc: 'Weimarstraat', tag: 'Familie', highlight: true },
+        { time: 'middag', title: 'Kerstconcert Ciconia', loc: 'Nieuwe Kerk', tag: 'Concert' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '11 & 12 dec', title: 'Studio 100 Singalong', loc: 'Symphony', tag: 'Familie', highlight: true },
-        { time: 'vanavond', title: 'Kerstconcert Corps d\'Esprit', loc: 'Grote Kerk Overschie', tag: 'Concert' },
+        { time: 'doorlopend (t/m 28 feb)', title: 'Winterwijck — schaatsen en winterspelen', loc: 'Plaswijckpark', tag: 'Familie', highlight: true },
+        { time: '17:00–20:00', title: 'RotiCruise — dinnercruise', loc: 'Rotterdam', tag: 'Culinair' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: '11:00–22:00', title: 'Gouda bij Kaarslicht — Goudse Glazen uitgelicht', loc: 'Gouda', tag: 'Familie', highlight: true },
-        { time: 'vandaag', title: 'Dickens Feest', loc: 'Oud Rijswijk', tag: 'Familie' },
+        { time: 'hele dag', title: 'Dickens Festijn — straattoneel, kerstmarkt & kinderactiviteiten', loc: 'Schiedam', tag: 'Familie', highlight: true },
+        { time: '10:00–21:00', title: 'Midwinter Fair — winters fantasyfestival', loc: 'Archeon, Alphen aan den Rijn', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'haagsallerlei.nl — Royal Winter Den Haag', url: 'https://haagsallerlei.nl/agenda-royal-winter-den-haag/' },
-    { label: 'ahoyexclusive.nl — agenda', url: 'https://www.ahoyexclusive.nl/agenda' },
-    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/evenementen' },
+    { label: 'allevents.in — Den Haag', url: 'https://allevents.in/the-hague/christmas--december' },
+    { label: 'dagjeweg.nl — Rotterdam 12 december', url: 'https://www.dagjeweg.nl/kalender/rotterdam/12-december-2026' },
+    { label: 'dagjeweg.nl — Zuid-Holland kinderen', url: 'https://www.dagjeweg.nl/zuid-holland/kinderen/12-december-2024' },
   ],
 };
