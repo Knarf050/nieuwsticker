@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zondag 13 december 2026',
-  updatedAt: '13-12-2026, 07:10',
+  dateLabel: 'Maandag 14 december 2026',
+  updatedAt: '14-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '13:00–17:00', title: 'Winter Wonder Kijkduin', loc: 'Kijkduin', tag: 'Familie', highlight: true },
-        { time: '11:30, 15:30 & 16:00', title: 'Cirque du Soleil — \'Twas the Night Before...', loc: 'World Forum', tag: 'Familie' },
+        { time: '20:00', title: 'Celtic Steps — An Irish Christmas', loc: 'AFAS Circustheater', tag: 'Familie', highlight: true },
+        { time: '19:00, vrije inloop', title: 'Meet4Music Kerst Sing Along', loc: 'Amare', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'hele dag', title: 'Diergaarde Blijdorp', loc: 'Rotterdam Zoo', tag: 'Familie', highlight: true },
-        { time: '10:00–17:00', title: 'Groene Kerstmarkt', loc: 'Trompenburg', tag: 'Familie' },
+        { time: 'vanavond', title: 'Kaarsjesavond', loc: 'Historisch Delfshaven', tag: 'Familie', highlight: true },
+        { time: '20:00', title: 'A Christmas Carol — Nederlands Douane Orkest', loc: 'Theater Zuidplein', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'laatste dag (t/m 13 dec)', title: 'Dordtse kerstmarkt', loc: 'Dordrecht', tag: 'Familie', highlight: true },
-        { time: '10:00–18:30', title: 'Midwinter Fair — winters fantasyfestival', loc: 'Archeon, Alphen aan den Rijn', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Drijvende IJsbaan', loc: 'Stadhuisplein, Leiden', tag: 'Familie', highlight: true },
+        { time: 'laatste dag (13 & 14 dec)', title: 'Keukenhof in kerstsferen', loc: 'Lisse', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'denhaag.com — agenda', url: 'https://denhaag.com/en/calendar' },
-    { label: 'dagjeweg.nl — Rotterdam 13 december', url: 'https://www.dagjeweg.nl/kalender/rotterdam/13-december-2026' },
-    { label: 'uitzinnig.nl — Zuid-Holland december', url: 'https://www.uitzinnig.nl/evenement/12/zuid-holland.aspx?m=0' },
+    { label: 'haagsallerlei.nl — Royal Winter Den Haag', url: 'https://haagsallerlei.nl/agenda-royal-winter-den-haag/' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/ontdek/theater-in-rotterdam/' },
+    { label: 'dagjeweg.nl — bezienswaardigheden', url: 'https://www.dagjeweg.nl/kalender/bezienswaardigheden/14-december-2026' },
   ],
 };
