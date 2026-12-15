@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Maandag 14 december 2026',
-  updatedAt: '14-12-2026, 07:10',
+  dateLabel: 'Dinsdag 15 december 2026',
+  updatedAt: '15-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '20:00', title: 'Celtic Steps — An Irish Christmas', loc: 'AFAS Circustheater', tag: 'Familie', highlight: true },
-        { time: '19:00, vrije inloop', title: 'Meet4Music Kerst Sing Along', loc: 'Amare', tag: 'Familie' },
+        { time: '19:30–21:30', title: 'Haagse Meezing Messiah — Residentie Orkest', loc: 'Amare', tag: 'Familie', highlight: true },
+        { time: 'heropent vandaag, 12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vanavond', title: 'Kaarsjesavond', loc: 'Historisch Delfshaven', tag: 'Familie', highlight: true },
-        { time: '20:00', title: 'A Christmas Carol — Nederlands Douane Orkest', loc: 'Theater Zuidplein', tag: 'Familie' },
+        { time: '15:30–17:30', title: 'Code Tour Rotterdam', loc: 'diverse locaties', tag: 'Familie', highlight: true },
+        { time: '20:00', title: 'UB40 ft. Ali Campbell', loc: 'Rotterdam Ahoy', tag: 'Concert' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Drijvende IJsbaan', loc: 'Stadhuisplein, Leiden', tag: 'Familie', highlight: true },
-        { time: 'laatste dag (13 & 14 dec)', title: 'Keukenhof in kerstsferen', loc: 'Lisse', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Corpus — reis door het menselijk lichaam', loc: 'Oegstgeest', tag: 'Familie', highlight: true },
+        { time: 'avond', title: 'Goudse Glazen aangelicht', loc: 'Sint-Janskerk, Gouda', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'haagsallerlei.nl — Royal Winter Den Haag', url: 'https://haagsallerlei.nl/agenda-royal-winter-den-haag/' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/ontdek/theater-in-rotterdam/' },
-    { label: 'dagjeweg.nl — bezienswaardigheden', url: 'https://www.dagjeweg.nl/kalender/bezienswaardigheden/14-december-2026' },
+    { label: 'theater.nl — Den Haag', url: 'https://www.theater.nl/voorstellingen/den-haag' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/ontdek/musea-in-rotterdam/' },
+    { label: 'go-kids.nl — gezinsuitjes Zuid-Holland', url: 'https://go-kids.nl/rotterdam/blog/top-gezinsuitjes-in-zuid-holland-om-december-te-vieren' },
   ],
 };
