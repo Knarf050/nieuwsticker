@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Dinsdag 15 december 2026',
-  updatedAt: '15-12-2026, 07:10',
+  dateLabel: 'Woensdag 16 december 2026',
+  updatedAt: '16-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '19:30–21:30', title: 'Haagse Meezing Messiah — Residentie Orkest', loc: 'Amare', tag: 'Familie', highlight: true },
-        { time: 'heropent vandaag, 12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
+        { time: '09:30', title: 'Ukkieconcert 1+', loc: 'Den Haag', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Museum Panorama Mesdag', loc: 'Den Haag', tag: 'Expositie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '15:30–17:30', title: 'Code Tour Rotterdam', loc: 'diverse locaties', tag: 'Familie', highlight: true },
-        { time: '20:00', title: 'UB40 ft. Ali Campbell', loc: 'Rotterdam Ahoy', tag: 'Concert' },
+        { time: '13:30', title: 'NEMO Science Tour', loc: 'Bibliotheek Delfshaven', tag: 'Familie', highlight: true },
+        { time: 'ca. 2 uur', title: 'Winterwandeling met spel', loc: 'Rotterdam', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Corpus — reis door het menselijk lichaam', loc: 'Oegstgeest', tag: 'Familie', highlight: true },
-        { time: 'avond', title: 'Goudse Glazen aangelicht', loc: 'Sint-Janskerk, Gouda', tag: 'Familie' },
+        { time: 'opent vandaag', title: 'Goudse IJsbaan', loc: 'Gouda', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'SilverDome — indoor schaatsen', loc: 'Zoetermeer', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'theater.nl — Den Haag', url: 'https://www.theater.nl/voorstellingen/den-haag' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/ontdek/musea-in-rotterdam/' },
-    { label: 'go-kids.nl — gezinsuitjes Zuid-Holland', url: 'https://go-kids.nl/rotterdam/blog/top-gezinsuitjes-in-zuid-holland-om-december-te-vieren' },
+    { label: 'oazis.app — Den Haag', url: 'https://oazis.app/en/event/ukkieconcert-1-den-haag-2026-12-16' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
+    { label: 'dagjeweg.nl — kerstvakantie Zuid-Holland', url: 'https://www.uitzinnig.nl/zuid-holland/kerstvakantie.aspx' },
   ],
 };
