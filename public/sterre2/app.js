@@ -2,7 +2,7 @@
    Bovenaan staat alle inhoud (woorden, zinnen, opgavenmakers); die deel
    heeft geen scherm nodig en is daardoor los te testen. Onderaan de app zelf. */
 "use strict";
-const VERSIE = "2026-11-15c";
+const VERSIE = "2026-12-16a";
 
 /* ---------- hulpjes ---------- */
 const rnd = (a,b)=>a+Math.floor(Math.random()*(b-a+1));
@@ -533,6 +533,9 @@ const today = ()=>datum(new Date());
 const gisteren = ()=>datum(new Date(Date.now()-864e5));
 const dagNr = s=>Math.round((new Date(s+"T12:00:00")-new Date("2026-01-01T12:00:00"))/864e5);
 const rustig = ()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* De kerstsfeer (sneeuw, muts) staat vanzelf aan in december en gaat na
+   Driekoningen weer uit. Er hoeft dus niets teruggedraaid te worden. */
+const isKerst = (d=new Date())=> d.getMonth()===11 || (d.getMonth()===0 && d.getDate()<=6);
 
 const STICKERPAGINAS = [
   ["Ruimte", ["🚀","🛸","🪐","🌍","🌙","☄️","👩‍🚀","🛰️","🔭","👽","🌠","🌌"]],
@@ -649,10 +652,17 @@ function ster(stemming, draagt){
   const pts=[]; for(let i=0;i<10;i++){ const r=i%2?23:46, a=-Math.PI/2+i*Math.PI/5; pts.push((50+r*Math.cos(a)).toFixed(1)+","+(53+r*Math.sin(a)).toFixed(1)); }
   const mond = stemming==="sip" ? `<path class="m-mouth" d="M42 64 q8 -6 16 0"/>` : stemming==="wauw" ? `<ellipse cx="50" cy="62" rx="5" ry="6" fill="#1E1A3A"/>` : `<path class="m-mouth" d="M41 59 q9 9 18 0"/>`;
   const ogen = stemming==="blij" ? `<path class="m-mouth" d="M38 50 q4 -5 8 0 M54 50 q4 -5 8 0"/>` : `<circle class="m-eye" cx="42" cy="49" r="3.4"/><circle class="m-eye" cx="58" cy="49" r="3.4"/>`;
-  const extra = !draagt ? "" : draagt==="🕶️" ? `<text x="50" y="57" font-size="30" text-anchor="middle">🕶️</text>`
+  // Met kerst gaat de kerstmuts voor: pet, hoed, helm en kroon wachten tot januari.
+  // Strik en zonnebril zitten niet op haar hoofd en blijven gewoon.
+  const muts = isKerst(), opHoofd = draagt && draagt!=="🎀" && draagt!=="🕶️";
+  const extra = !draagt || (muts && opHoofd) ? "" : draagt==="🕶️" ? `<text x="50" y="57" font-size="30" text-anchor="middle">🕶️</text>`
     : draagt==="🎀" ? `<text x="50" y="92" font-size="22" text-anchor="middle">🎀</text>` : `<text x="50" y="24" font-size="30" text-anchor="middle">${draagt}</text>`;
-  return `<svg class="mascot" width="100" height="100" viewBox="0 0 100 100" aria-hidden="true" style="overflow:visible"><polygon class="m-body" points="${pts.join(" ")}"/>${ogen}${mond}<circle class="m-cheek" cx="35" cy="57" r="4"/><circle class="m-cheek" cx="65" cy="57" r="4"/>${extra}</svg>`;
+  return `<svg class="mascot" width="100" height="100" viewBox="0 0 100 100" aria-hidden="true" style="overflow:visible"><polygon class="m-body" points="${pts.join(" ")}"/>${ogen}${mond}<circle class="m-cheek" cx="35" cy="57" r="4"/><circle class="m-cheek" cx="65" cy="57" r="4"/>${extra}${muts?KERSTMUTS:""}</svg>`;
 }
+const KERSTMUTS = `<g class="muts"><path d="M32 30 C33 16 40 1 54 -3 C66 -6 79 3 83 20 C76 13 69 13 64 17 C66 22 67 26 68 30 Z" fill="#E2333F" stroke="#9E1E2A" stroke-width="2" stroke-linejoin="round"/>`
+  + `<path d="M39 25 C41 15 46 7 53 3" fill="none" stroke="#F5747C" stroke-width="2.6" stroke-linecap="round" opacity=".85"/>`
+  + `<rect x="28" y="24.5" width="44" height="11" rx="5.5" fill="#fff" stroke="#B9C2D3" stroke-width="1.6" transform="rotate(-5 50 30)"/>`
+  + `<circle cx="83.5" cy="21" r="5.8" fill="#fff" stroke="#B9C2D3" stroke-width="1.6"/></g>`;
 function toast(t){ const el=$("toast"); el.textContent=t; el.classList.add("show"); clearTimeout(toast.t); toast.t=setTimeout(()=>el.classList.remove("show"),2800); }
 function confetti(){
   if(rustig()) return;
@@ -662,6 +672,85 @@ function confetti(){
     d.forEach(p=>{ p.vy+=0.4; p.x+=p.vx; p.y+=p.vy; p.a+=0.2; ctx.save(); ctx.translate(p.x,p.y); ctx.rotate(p.a); ctx.fillStyle=p.k; ctx.fillRect(-p.r/2,-p.r/2,p.r,p.r*1.6); ctx.restore(); });
     if(++t<110) requestAnimationFrame(stap); else ctx.clearRect(0,0,c.width,c.height); })();
 }
+
+/* ---------- sneeuw ---------- */
+/* Eén doek over het hele scherm. Op het beginscherm en in de menu's valt de
+   sneeuw vóór alles langs; tijdens het oefenen ligt hij achter de kaarten,
+   zodat hij nooit over een woord of som heen valt. */
+let sneeuwAan = load("sterre2-sneeuw", true);
+const SNEEUW_ACHTER = new Set(["game","race","spel"]);
+const sneeuw = {c:null, ctx:null, v:[], spr:[], w:0, h:0, dpr:1, raf:0, laatst:0, t:0, maatTimer:0};
+function sneeuwSprites(){
+  const dpr=sneeuw.dpr, rand="rgba(96,128,182,.42)";
+  const maak=(maat,teken)=>{ const c=document.createElement("canvas"); c.width=c.height=Math.ceil(maat*dpr);
+    const x=c.getContext("2d"); x.scale(dpr,dpr); teken(x,maat/2); return {c,maat}; };
+  // Een rond vlokje met een zachte schaduw, zodat het ook op wit als sneeuw te zien is.
+  const rond=r=>maak(2*r+8,(x,m)=>{ x.shadowColor="rgba(60,90,140,.55)"; x.shadowBlur=2.2*dpr; x.shadowOffsetY=0.5*dpr;
+    x.fillStyle="#fff"; x.beginPath(); x.arc(m,m,r,0,7); x.fill(); });
+  // Een sneeuwkristal met zes armen en zijtakjes.
+  const kristal=L=>maak(2*L+6,(x,m)=>{ x.lineCap="round";
+    for(const [kleur,dik] of [[rand,3.2],["#fff",1.6]]){ x.strokeStyle=kleur; x.lineWidth=dik; x.beginPath();
+      for(let i=0;i<6;i++){ const a=i*Math.PI/3, cx=Math.cos(a), cy=Math.sin(a), b=0.55*L, tak=0.3*L;
+        x.moveTo(m,m); x.lineTo(m+cx*L, m+cy*L);
+        for(const z of [1,-1]){ const aa=a+z*0.8; x.moveTo(m+cx*b, m+cy*b); x.lineTo(m+cx*b+Math.cos(aa)*tak, m+cy*b+Math.sin(aa)*tak); } }
+      x.stroke(); } });
+  sneeuw.spr=[rond(1.4), rond(2.1), rond(2.9), kristal(5), kristal(7)];
+}
+function nieuweVlok(boven){
+  const k=Math.random(), s = k<0.38?0 : k<0.62?1 : k<0.78?2 : k<0.92?3 : 4;
+  const diep=[0.55,0.75,0.95,0.85,1][s];   // grote vlokken zijn dichterbij en vallen sneller
+  return {x:Math.random()*sneeuw.w, y: boven ? -12-Math.random()*60 : Math.random()*sneeuw.h, s,
+    vy:(22+Math.random()*20)*diep, amp:5+Math.random()*14, f:0.35+Math.random()*0.7, fase:Math.random()*7,
+    rot:Math.random()*7, vr:(Math.random()-0.5)*0.7};
+}
+function sneeuwMaat(){
+  const dpr=Math.min(2, window.devicePixelRatio||1), c=sneeuw.c;
+  const nieuwDpr = dpr!==sneeuw.dpr || !sneeuw.spr.length;
+  sneeuw.dpr=dpr; sneeuw.w=innerWidth; sneeuw.h=innerHeight;
+  c.width=Math.round(sneeuw.w*dpr); c.height=Math.round(sneeuw.h*dpr); sneeuw.ctx.setTransform(dpr,0,0,dpr,0,0);
+  if(nieuwDpr) sneeuwSprites();
+  const doel=Math.min(70, Math.round(sneeuw.w*sneeuw.h/8000));
+  sneeuw.v=sneeuw.v.filter(f=>!f.bui).slice(0,doel);
+  while(sneeuw.v.length<doel) sneeuw.v.push(nieuweVlok(false));
+}
+function sneeuwTeken(dt){
+  const {ctx,w,h,spr}=sneeuw, t=(sneeuw.t+=dt); ctx.clearRect(0,0,w,h);
+  let weg=false;
+  for(const f of sneeuw.v){
+    f.y+=f.vy*dt; f.rot+=f.vr*dt;
+    if(f.y>h+14){ if(f.bui){ f.weg=true; weg=true; continue; } Object.assign(f, nieuweVlok(true)); }
+    const p=spr[f.s], x=f.x+Math.sin(t*f.f+f.fase)*f.amp, half=p.maat/2;
+    if(f.s>=3){ ctx.save(); ctx.translate(x,f.y); ctx.rotate(f.rot); ctx.drawImage(p.c,-half,-half,p.maat,p.maat); ctx.restore(); }
+    else ctx.drawImage(p.c, x-half, f.y-half, p.maat, p.maat);
+  }
+  if(weg) sneeuw.v=sneeuw.v.filter(f=>!f.weg);
+}
+function sneeuwStap(nu){
+  sneeuw.raf=requestAnimationFrame(sneeuwStap);
+  if(sneeuw.laatst && nu-sneeuw.laatst<30) return;   // zo'n 30 beelden per seconde is genoeg voor sneeuw
+  const dt = sneeuw.laatst ? Math.min(0.08,(nu-sneeuw.laatst)/1000) : 0; sneeuw.laatst=nu;
+  sneeuwTeken(dt);
+}
+function sneeuwBijwerken(){
+  const kerst=isKerst(), aan=kerst && sneeuwAan, c=$("sneeuw");
+  document.documentElement.classList.toggle("kerst", kerst);
+  cancelAnimationFrame(sneeuw.raf); sneeuw.raf=0; sneeuw.laatst=0;
+  c.hidden=!aan; if(!aan) return;
+  if(!sneeuw.ctx){ sneeuw.c=c; sneeuw.ctx=c.getContext("2d"); }
+  sneeuwMaat();
+  // Wie op de iPhone "minder beweging" aan heeft, krijgt stilstaande sneeuw.
+  if(rustig()) sneeuwTeken(0); else sneeuw.raf=requestAnimationFrame(sneeuwStap);
+}
+function sneeuwBui(){
+  if($("sneeuw").hidden || rustig()) return;
+  for(let i=0;i<26;i++){ const f=nieuweVlok(true); f.bui=true; f.y=-10-Math.random()*140; f.vy*=1.35; sneeuw.v.push(f); }
+}
+function zetSneeuwKnop(){
+  const b=$("sneeuwBtn"); b.hidden=!isKerst();
+  b.setAttribute("aria-pressed",String(sneeuwAan)); b.querySelector("b").textContent=sneeuwAan?"aan":"uit";
+}
+addEventListener("resize", ()=>{ clearTimeout(sneeuw.maatTimer); sneeuw.maatTimer=setTimeout(()=>{
+  if(sneeuw.ctx && !$("sneeuw").hidden){ sneeuwMaat(); if(rustig()) sneeuwTeken(0); } }, 150); });
 
 /* ---------- thema en kleur ---------- */
 const isDonker = ()=>{ const t=document.documentElement.dataset.theme; return t==="dark" || (!t && matchMedia("(prefers-color-scheme: dark)").matches); };
@@ -675,7 +764,7 @@ function zetThema(t){ if(t) document.documentElement.dataset.theme=t; else delet
 
 /* ---------- beginscherm ---------- */
 const SCHERMEN=["home","cat","game","race","result","album","overzicht","instel","spel","diploma"];
-function show(id){ SCHERMEN.forEach(s=>$(s).hidden = s!==id); scrollTo(0,0); }
+function show(id){ SCHERMEN.forEach(s=>$(s).hidden = s!==id); $("sneeuw").classList.toggle("achter", SNEEUW_ACHTER.has(id)); scrollTo(0,0); }
 const rang = xp=>{ const n=Math.floor(xp/150); return {n:n+1, naam:RANGEN[Math.min(n,RANGEN.length-1)], deel:(xp%150)/150}; };
 const reeksNu = ()=> (P.lastDay===today() || P.lastDay===gisteren()) ? P.streak : 0;
 const vandaagN = ()=> P.dag===today() ? P.dagN : 0;
@@ -701,8 +790,12 @@ function renderHome(){
     <div class="chip${sk?"":" off"}"><span class="em">🔥</span>${sk}<small>${sk===1?"dag":"dagen"}</small></div>
     <div class="chip${n>=2?"":" off"}"><span class="em">${n>=2?"✅":"🎯"}</span>${Math.min(n,2)}/2</div>`;
   $("heroSter").innerHTML = ster("blij", kl&&kl[0]);
-  const hoi = P.naam ? `Hoi ${P.naam}! ` : "Hoi! ";
-  $("bubble").textContent = n>=2 ? "Dagdoel gehaald. Knap gedaan!" : P.rounds===0 ? hoi+"Waar begin je mee?" : n===1 ? "Nog één ronde voor je dagdoel." : hoi+pick(["Klaar voor de start?","Lezen, rekenen of puzzelen?","Zullen we racen?"]);
+  const hoi = P.naam ? `Hoi ${P.naam}! ` : "Hoi! ", nu=new Date(), m=nu.getMonth(), d=nu.getDate();
+  const feest = m===11 && d>=24 && d<=26 ? "Vrolijk kerstfeest! 🎄" : m===11 && d===31 ? "Vanavond oud en nieuw! 🎆"
+    : m===0 && d<=6 ? `Gelukkig nieuwjaar${P.naam?", "+P.naam:""}! 🎉` : null;
+  const gewoon = isKerst() ? ["Ho ho ho! Klaar voor de start?","Het sneeuwt! Lezen, rekenen of puzzelen?","Zullen we racen door de sneeuw?"]
+    : ["Klaar voor de start?","Lezen, rekenen of puzzelen?","Zullen we racen?"];
+  $("bubble").textContent = n>=2 ? "Dagdoel gehaald. Knap gedaan!" : P.rounds===0 ? hoi+"Waar begin je mee?" : n===1 ? "Nog één ronde voor je dagdoel." : feest || hoi+pick(gewoon);
   // ruimtereis en week
   const stap=Math.floor(P.rounds/REIS_STAP), doel=REIS[stap%REIS.length], van = stap ? REIS[(stap-1)%REIS.length][0] : "🌍", over=REIS_STAP-P.rounds%REIS_STAP;
   const ma=new Date(); ma.setDate(ma.getDate()-((ma.getDay()+6)%7));
@@ -841,7 +934,8 @@ function nieuweSticker(){
 function mijlpalen(wasRang, wasRondes){
   const r=[], nu=rang(P.xp);
   if(nu.n>wasRang){ const kl=kleding(nu.n), had=kleding(wasRang);
-    r.push(`<div class="reward"><span class="ic">🎖️</span><div><b>Nieuwe rang: ${nu.naam}</b>${kl && (!had || had[0]!==kl[0]) ? `<small>Sterre krijgt ${kl[1]} ${kl[0]}</small>`:""}</div></div>`); }
+    const naKerst = kl && isKerst() && kl[0]!=="🎀" && kl[0]!=="🕶️" ? " Na de kerst zet ze die op." : "";
+    r.push(`<div class="reward"><span class="ic">🎖️</span><div><b>Nieuwe rang: ${nu.naam}</b>${kl && (!had || had[0]!==kl[0]) ? `<small>Sterre krijgt ${kl[1]} ${kl[0]}.${naKerst}</small>`:""}</div></div>`); }
   if(Math.floor(P.rounds/REIS_STAP)>Math.floor(wasRondes/REIS_STAP)){ const d=REIS[(Math.floor(P.rounds/REIS_STAP)-1)%REIS.length];
     r.push(`<div class="reward"><span class="ic">${d[0]}</span><div><b>Geland op ${d[1]}!</b><small>de raket vliegt door naar de volgende</small></div></div>`); }
   const b=boodschap(); if(b.open.size>=b.totaal) r.push(`<div class="reward"><span class="ic">🔓</span><div><b>Boodschap gekraakt!</b><small>“${b.tekst}”</small></div></div>`);
@@ -1112,7 +1206,16 @@ $("backupBtn").onclick = ()=>{ $("backup").hidden=!$("backup").hidden; $("backup
 $("copyCode").onclick = async ()=>{ try{ await navigator.clipboard.writeText($("backupCode").value); toast("Code gekopieerd"); }catch(e){ $("backupCode").select(); toast("Selecteer en kopieer de code"); } };
 $("restoreBtn").onclick = ()=>{ const p=decodeP($("restoreCode").value); if(!p){ toast("Deze code klopt niet"); return; } p.gen=Math.max(P.gen,p.gen)+1; P=p; zetKleur(); persist(); toast("Voortgang teruggezet"); goHome(); };
 $("resetBtn").onclick = ()=>{ if(confirm("Alle stickers en sterren van Sterre 2 wissen? Dit kan niet ongedaan worden gemaakt.")){ const g=P.gen+1; P=FRESH(); P.gen=g; lastig=[]; save("sterre2-lastig",lastig); zetKleur(); persist(); goHome(); } };
+$("sneeuwBtn").onclick = ()=>{ sneeuwAan=!sneeuwAan; save("sterre2-sneeuw",sneeuwAan); zetSneeuwKnop(); sneeuwBijwerken(); };
+// Tik op Sterre in de sterrenhemel: met kerst geeft dat een sneeuwbui.
+$("heroStage").onclick = ()=>{ if(!isKerst()) return;
+  $("bubble").textContent = pick(["Ho ho ho! ❄️","Brrr, wat koud!","Kijk eens hoeveel sneeuw!","Nog meer sneeuw!"]);
+  sneeuwBui(); speel("pop"); };
+// Blijft de app dagen open staan, dan gaat de kerstsfeer toch op tijd aan of uit.
+document.addEventListener("visibilitychange", ()=>{
+  if(!document.hidden && document.documentElement.classList.contains("kerst")!==isKerst()){ zetSneeuwKnop(); sneeuwBijwerken(); if(!$("home").hidden) renderHome(); } });
 $("versie").textContent = VERSIE;
 if("serviceWorker" in navigator && location.protocol==="https:") navigator.serviceWorker.register("/sterre2/sw.js").catch(()=>{});
+zetSneeuwKnop(); sneeuwBijwerken();
 zetKleur(); renderHome();
 })();
