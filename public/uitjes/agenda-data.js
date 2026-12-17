@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Woensdag 16 december 2026',
-  updatedAt: '16-12-2026, 07:10',
+  dateLabel: 'Donderdag 17 december 2026',
+  updatedAt: '17-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '09:30', title: 'Ukkieconcert 1+', loc: 'Den Haag', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Museum Panorama Mesdag', loc: 'Den Haag', tag: 'Expositie' },
+        { time: 'avond, gratis', title: 'Verlichte boten', loc: 'Tweede Haven, Scheveningen', tag: 'Familie', highlight: true },
+        { time: '19:30', title: 'Cirque du Soleil — \'Twas the Night Before...', loc: 'World Forum', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '13:30', title: 'NEMO Science Tour', loc: 'Bibliotheek Delfshaven', tag: 'Familie', highlight: true },
-        { time: 'ca. 2 uur', title: 'Winterwandeling met spel', loc: 'Rotterdam', tag: 'Familie' },
+        { time: 'vanavond', title: 'The Lord of the Rings: The Fellowship of the Ring in Concert', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Maritiem Museum Rotterdam', loc: 'Rotterdam', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'opent vandaag', title: 'Goudse IJsbaan', loc: 'Gouda', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'SilverDome — indoor schaatsen', loc: 'Zoetermeer', tag: 'Familie' },
+        { time: 'heropent vandaag (t/m 20 dec)', title: 'Kerstmarkt Hooglandse Kerkgracht', loc: 'Leiden', tag: 'Familie', highlight: true },
+        { time: 'vandaag', title: 'Nederlandse Modelspoordagen', loc: 'Broodfabriek, Rijswijk', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'oazis.app — Den Haag', url: 'https://oazis.app/en/event/ukkieconcert-1-den-haag-2026-12-16' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
-    { label: 'dagjeweg.nl — kerstvakantie Zuid-Holland', url: 'https://www.uitzinnig.nl/zuid-holland/kerstvakantie.aspx' },
+    { label: 'uitzinnig.nl — Zuid-Holland kerstvakantie', url: 'https://www.uitzinnig.nl/zuid-holland/kerstvakantie.aspx' },
+    { label: 'podiuminfo.nl — Rotterdam', url: 'https://www.podiuminfo.nl/concertagenda/2026/12/17/' },
+    { label: 'dagjeweg.nl — Zuid-Holland 17 december', url: 'https://www.dagjeweg.nl/kalender/17-december-2026' },
   ],
 };
