@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zaterdag 19 december 2026',
-  updatedAt: '19-12-2026, 07:10',
+  dateLabel: 'Zondag 20 december 2026',
+  updatedAt: '20-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'vanaf 12:00', title: 'Dickens Festival', loc: 'Het Loosduins Montmartre', tag: 'Familie', highlight: true },
-        { time: '14:00', title: 'Atlantikwallmuseum — winteropenstelling', loc: 'Kijkduin', tag: 'Familie' },
+        { time: 'laatste dag (t/m 20 dec), gratis', title: 'Snowfest The Hague', loc: 'Koekamp', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Cool Event — schaatsbaan', loc: 'Kurhausplein, Scheveningen', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vandaag', title: 'Ashton Brothers Kerstcircus', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Winterspeurtocht langs Erasmusbrug en Markthal', loc: 'Rotterdam', tag: 'Familie' },
+        { time: 'opent vandaag (t/m 30 dec)', title: 'Winter Wonderland', loc: 'Rotterdam', tag: 'Familie', highlight: true },
+        { time: 'vandaag', title: 'Holiday pop-up market', loc: 'Museum Rotterdam Het Steiger', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'laatste dag (t/m 19 dec)', title: 'Winterlicht — lichtkunstfestival', loc: 'Julianapark, Schiedam', tag: 'Familie', highlight: true },
-        { time: 'vanavond', title: 'Lichtjesavond', loc: 'Stellendam', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Archeon viert de winter', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
+        { time: '4,8, 6 of 10 km', title: 'Erwtensoepwandeling', loc: 'Noordwijk aan Zee', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'allevents.in — Den Haag', url: 'https://allevents.in/the-hague/christmas--december' },
-    { label: 'uitrotterdam.com — kerst Rotterdam', url: 'https://uitrotterdam.com/kerst/' },
-    { label: 'dagjeweg.nl — Zuid-Holland feesten', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/feesten' },
+    { label: 'evenitto.com — Den Haag december', url: 'https://evenitto.com/nl/en/blog/den-haag-december-2026' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
+    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
   ],
 };
