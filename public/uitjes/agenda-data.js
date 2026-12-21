@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zondag 20 december 2026',
-  updatedAt: '20-12-2026, 07:10',
+  dateLabel: 'Maandag 21 december 2026',
+  updatedAt: '21-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'laatste dag (t/m 20 dec), gratis', title: 'Snowfest The Hague', loc: 'Koekamp', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Cool Event — schaatsbaan', loc: 'Kurhausplein, Scheveningen', tag: 'Familie' },
+        { time: 'dagelijks geopend', title: 'Groot Kerstcircus', loc: 'Malieveld', tag: 'Familie', highlight: true },
+        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'opent vandaag (t/m 30 dec)', title: 'Winter Wonderland', loc: 'Rotterdam', tag: 'Familie', highlight: true },
-        { time: 'vandaag', title: 'Holiday pop-up market', loc: 'Museum Rotterdam Het Steiger', tag: 'Familie' },
+        { time: '20:00–22:00', title: '3JS Christmas Show', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
+        { time: '10:00–23:00 (t/m 30 dec)', title: 'Winter Wonderland', loc: 'Rotterdam Ahoy', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Archeon viert de winter', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
-        { time: '4,8, 6 of 10 km', title: 'Erwtensoepwandeling', loc: 'Noordwijk aan Zee', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Space Expo — alles over ruimtevaart', loc: 'Noordwijk', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Wereldmuseum', loc: 'Leiden', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'evenitto.com — Den Haag december', url: 'https://evenitto.com/nl/en/blog/den-haag-december-2026' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
-    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
+    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/kalender/den-haag/21-december-2026' },
+    { label: 'songkick.com — Rotterdam', url: 'https://www.songkick.com/metro-areas/31405-netherlands-rotterdam' },
+    { label: 'dagjeweg.nl — Zuid-Holland kinderen', url: 'https://www.dagjeweg.nl/zuid-holland/kinderen/26-mei-2025' },
   ],
 };
