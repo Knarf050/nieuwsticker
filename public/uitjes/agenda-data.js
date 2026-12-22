@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Maandag 21 december 2026',
-  updatedAt: '21-12-2026, 07:10',
+  dateLabel: 'Dinsdag 22 december 2026',
+  updatedAt: '22-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'dagelijks geopend', title: 'Groot Kerstcircus', loc: 'Malieveld', tag: 'Familie', highlight: true },
-        { time: '12:00–21:00 (t/m 23 dec)', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie' },
+        { time: 'vandaag', title: 'Madurodam — winterprogramma', loc: 'Madurodam', tag: 'Familie', highlight: true },
+        { time: 'gratis, ruim 60 boten', title: 'Lichtjesroute', loc: 'Tweede Haven, Scheveningen', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '20:00–22:00', title: '3JS Christmas Show', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
-        { time: '10:00–23:00 (t/m 30 dec)', title: 'Winter Wonderland', loc: 'Rotterdam Ahoy', tag: 'Familie' },
+        { time: '15:30–17:00', title: 'Ashton Brothers Kerstcircus — Part III', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
+        { time: '10:00–17:00', title: 'Kerstvakantieprogramma', loc: 'Kunsthal Rotterdam', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'Space Expo — alles over ruimtevaart', loc: 'Noordwijk', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Wereldmuseum', loc: 'Leiden', tag: 'Familie' },
+        { time: 'avondwandeling', title: 'Archeon — lichtshows en vuurshow', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
+        { time: 'vanaf 7 jaar', title: 'Knutselactiviteiten — kerstboomhanger of dromenvanger', loc: 'Rijksmuseum van Oudheden, Leiden', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/kalender/den-haag/21-december-2026' },
-    { label: 'songkick.com — Rotterdam', url: 'https://www.songkick.com/metro-areas/31405-netherlands-rotterdam' },
-    { label: 'dagjeweg.nl — Zuid-Holland kinderen', url: 'https://www.dagjeweg.nl/zuid-holland/kinderen/26-mei-2025' },
+    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/kalender/den-haag/22-december-2026' },
+    { label: 'uitagendarotterdam.nl — kerst in Rotterdam', url: 'https://www.uitagendarotterdam.nl/ontdek/kerst-in-rotterdam/' },
+    { label: 'dagjeweg.nl — Leiden', url: 'https://www.dagjeweg.nl/kalender/leiden/22-december-2026' },
   ],
 };
