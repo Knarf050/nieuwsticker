@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Dinsdag 22 december 2026',
-  updatedAt: '22-12-2026, 07:10',
+  dateLabel: 'Woensdag 23 december 2026',
+  updatedAt: '23-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'vandaag', title: 'Madurodam — winterprogramma', loc: 'Madurodam', tag: 'Familie', highlight: true },
-        { time: 'gratis, ruim 60 boten', title: 'Lichtjesroute', loc: 'Tweede Haven, Scheveningen', tag: 'Familie' },
+        { time: 'laatste dag, 12:00–21:00', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie', highlight: true },
+        { time: 'doorlopend (t/m 6 jan)', title: 'Kerststallen uit de hele wereld', loc: 'Atrium Den Haag', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '15:30–17:00', title: 'Ashton Brothers Kerstcircus — Part III', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
-        { time: '10:00–17:00', title: 'Kerstvakantieprogramma', loc: 'Kunsthal Rotterdam', tag: 'Familie' },
+        { time: '10:00–23:00, met Tino Martin', title: 'Winter Wonderland', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
+        { time: '12:00–15:00', title: 'Rotown\'s Kinderdisco', loc: 'Rotown', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'avondwandeling', title: 'Archeon — lichtshows en vuurshow', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
-        { time: 'vanaf 7 jaar', title: 'Knutselactiviteiten — kerstboomhanger of dromenvanger', loc: 'Rijksmuseum van Oudheden, Leiden', tag: 'Familie' },
+        { time: '11:00–16:00', title: 'Portlantis — kerstdecoraties van klei maken', loc: 'Maasvlakte', tag: 'Familie', highlight: true },
+        { time: 'vandaag', title: 'Winter in de Imkerij', loc: 'Ouddorp', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/kalender/den-haag/22-december-2026' },
-    { label: 'uitagendarotterdam.nl — kerst in Rotterdam', url: 'https://www.uitagendarotterdam.nl/ontdek/kerst-in-rotterdam/' },
-    { label: 'dagjeweg.nl — Leiden', url: 'https://www.dagjeweg.nl/kalender/leiden/22-december-2026' },
+    { label: 'haagsallerlei.nl — Royal Winter Den Haag', url: 'https://haagsallerlei.nl/agenda-royal-winter-den-haag/' },
+    { label: 'uitagendarotterdam.nl — Winter Wonderland', url: 'https://www.uitagendarotterdam.nl/agenda/winter-wonderland-rotterdam/' },
+    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
   ],
 };
