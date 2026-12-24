@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Woensdag 23 december 2026',
-  updatedAt: '23-12-2026, 07:10',
+  dateLabel: 'Donderdag 24 december 2026 — Kerstavond',
+  updatedAt: '24-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'laatste dag, 12:00–21:00', title: 'Royal Christmas Fair', loc: 'Lange Voorhout', tag: 'Familie', highlight: true },
-        { time: 'doorlopend (t/m 6 jan)', title: 'Kerststallen uit de hele wereld', loc: 'Atrium Den Haag', tag: 'Familie' },
+        { time: '19:00', title: 'KinderKerstmusical', loc: 'Doopsgezinde Kerk', tag: 'Familie', highlight: true },
+        { time: 'avond, gratis', title: 'Kerstnachtdienst', loc: 'Grote Kerk', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '10:00–23:00, met Tino Martin', title: 'Winter Wonderland', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
-        { time: '12:00–15:00', title: 'Rotown\'s Kinderdisco', loc: 'Rotown', tag: 'Familie' },
+        { time: '10:00–17:00', title: 'Kunsthal Rotterdam — kerstavond geopend', loc: 'Rotterdam', tag: 'Familie', highlight: true },
+        { time: 'met Jonna Fraser', title: 'Winter Wonderland — I Love Urban Xmas Special', loc: 'Rotterdam Ahoy', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: '11:00–16:00', title: 'Portlantis — kerstdecoraties van klei maken', loc: 'Maasvlakte', tag: 'Familie', highlight: true },
-        { time: 'vandaag', title: 'Winter in de Imkerij', loc: 'Ouddorp', tag: 'Familie' },
+        { time: 'vanavond', title: 'Kerstwandeling', loc: 'Stellendam', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Archeon — Vier de winter, met haardvuren', loc: 'Alphen aan den Rijn', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'haagsallerlei.nl — Royal Winter Den Haag', url: 'https://haagsallerlei.nl/agenda-royal-winter-den-haag/' },
-    { label: 'uitagendarotterdam.nl — Winter Wonderland', url: 'https://www.uitagendarotterdam.nl/agenda/winter-wonderland-rotterdam/' },
-    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
+    { label: 'stappenindenhaag.nl — kerstavond', url: 'https://stappenindenhaag.nl/agenda-evenement/kerstavond/' },
+    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
+    { label: 'dagjeweg.nl — kerst Zuid-Holland', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/kerst' },
   ],
 };
