@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Donderdag 24 december 2026 — Kerstavond',
-  updatedAt: '24-12-2026, 07:10',
+  dateLabel: 'Vrijdag 25 december 2026 — Eerste Kerstdag',
+  updatedAt: '25-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '19:00', title: 'KinderKerstmusical', loc: 'Doopsgezinde Kerk', tag: 'Familie', highlight: true },
-        { time: 'avond, gratis', title: 'Kerstnachtdienst', loc: 'Grote Kerk', tag: 'Familie' },
+        { time: '11:30 & 15:00', title: 'Groot Kerstcircus', loc: 'Malieveld', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Madurodam — winterse miniatuurwerelden', loc: 'Madurodam', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '10:00–17:00', title: 'Kunsthal Rotterdam — kerstavond geopend', loc: 'Rotterdam', tag: 'Familie', highlight: true },
-        { time: 'met Jonna Fraser', title: 'Winter Wonderland — I Love Urban Xmas Special', loc: 'Rotterdam Ahoy', tag: 'Familie' },
+        { time: 'vandaag', title: 'Ashton Brothers Kerstcircus', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
+        { time: '09:00–18:00', title: 'Schaatsbaan Rotterdam', loc: 'Rotterdam', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'vanavond', title: 'Kerstwandeling', loc: 'Stellendam', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Archeon — Vier de winter, met haardvuren', loc: 'Alphen aan den Rijn', tag: 'Familie' },
+        { time: 'opent vandaag', title: 'Archeon — Vier de Winter', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
+        { time: '12:00–17:00', title: 'Drijvende IJsbaan', loc: 'Leiden', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'stappenindenhaag.nl — kerstavond', url: 'https://stappenindenhaag.nl/agenda-evenement/kerstavond/' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
-    { label: 'dagjeweg.nl — kerst Zuid-Holland', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/kerst' },
+    { label: 'rallytakesthetrain.com — kerst met kinderen Den Haag', url: 'https://www.rallytakesthetrain.com/christmas-events/kerst-met-kinderen-den-haag' },
+    { label: 'uitrotterdam.com — kerst Rotterdam', url: 'https://uitrotterdam.com/kerst/' },
+    { label: 'uitzinnig.nl — eerste kerstdag', url: 'https://www.uitzinnig.nl/thema/264-wat-te-doen-op-eerste-kerstdag-2026-bekijk-alle-dagje-uit-tips.aspx' },
   ],
 };
