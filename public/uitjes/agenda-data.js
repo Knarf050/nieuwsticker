@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Vrijdag 25 december 2026 — Eerste Kerstdag',
-  updatedAt: '25-12-2026, 07:10',
+  dateLabel: 'Zaterdag 26 december 2026 — Tweede Kerstdag',
+  updatedAt: '26-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '11:30 & 15:00', title: 'Groot Kerstcircus', loc: 'Malieveld', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Madurodam — winterse miniatuurwerelden', loc: 'Madurodam', tag: 'Familie' },
+        { time: 'vandaag', title: 'Holland Opera — jeugdopera Pinokkio', loc: 'De Veerensmederij', tag: 'Familie', highlight: true },
+        { time: '10:30 & 13:30', title: 'Familieworkshop — schilder een kerststilleven', loc: 'Mauritshuis', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vandaag', title: 'Ashton Brothers Kerstcircus', loc: 'Rotterdam Ahoy', tag: 'Familie', highlight: true },
-        { time: '09:00–18:00', title: 'Schaatsbaan Rotterdam', loc: 'Rotterdam', tag: 'Familie' },
+        { time: 'vandaag', title: 'De Kerstman komt langs', loc: 'Euromast', tag: 'Familie', highlight: true },
+        { time: '10:00–17:00', title: 'Kerstspeurtocht en knutselactiviteit', loc: 'Maritiem Museum Rotterdam', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'opent vandaag', title: 'Archeon — Vier de Winter', loc: 'Alphen aan den Rijn', tag: 'Familie', highlight: true },
-        { time: '12:00–17:00', title: 'Drijvende IJsbaan', loc: 'Leiden', tag: 'Familie' },
+        { time: 'vandaag', title: 'Kersttramrit — RTM', loc: 'Ouddorp', tag: 'Familie', highlight: true },
+        { time: 'gratis', title: 'Robotfoto-expositie', loc: 'Huis van Delft', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'rallytakesthetrain.com — kerst met kinderen Den Haag', url: 'https://www.rallytakesthetrain.com/christmas-events/kerst-met-kinderen-den-haag' },
-    { label: 'uitrotterdam.com — kerst Rotterdam', url: 'https://uitrotterdam.com/kerst/' },
-    { label: 'uitzinnig.nl — eerste kerstdag', url: 'https://www.uitzinnig.nl/thema/264-wat-te-doen-op-eerste-kerstdag-2026-bekijk-alle-dagje-uit-tips.aspx' },
+    { label: 'kidsproof.nl — Den Haag tweede kerstdag', url: 'https://www.kidsproof.nl/denhaag/blog/tweede-kerstdag-uitjes-met-kinderen/' },
+    { label: 'kidsproof.nl — Rotterdam tweede kerstdag', url: 'https://www.kidsproof.nl/rotterdam/blog/tweede-kerstdag-uitjes-met-kinderen/' },
+    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
   ],
 };
