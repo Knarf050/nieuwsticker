@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Zaterdag 26 december 2026 — Tweede Kerstdag',
-  updatedAt: '26-12-2026, 07:10',
+  dateLabel: 'Zondag 27 december 2026',
+  updatedAt: '27-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: 'vandaag', title: 'Holland Opera — jeugdopera Pinokkio', loc: 'De Veerensmederij', tag: 'Familie', highlight: true },
-        { time: '10:30 & 13:30', title: 'Familieworkshop — schilder een kerststilleven', loc: 'Mauritshuis', tag: 'Familie' },
+        { time: '14:30', title: 'De Sneeuwkoningin', loc: 'Amare', tag: 'Familie', highlight: true },
+        { time: '11:00–16:00', title: 'Mode ontwerpen in Delfts blauw — workshop', loc: 'Kunstmuseum Den Haag', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: 'vandaag', title: 'De Kerstman komt langs', loc: 'Euromast', tag: 'Familie', highlight: true },
-        { time: '10:00–17:00', title: 'Kerstspeurtocht en knutselactiviteit', loc: 'Maritiem Museum Rotterdam', tag: 'Familie' },
+        { time: '12:30 & 15:00', title: 'Woezel en Pip — Tovertuinfeest', loc: 'Theater Zuidplein', tag: 'Familie', highlight: true },
+        { time: 'avond', title: 'Rotterdam Night Walk — verlichte winterwandeling', loc: 'Plein 1940', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'vandaag', title: 'Kersttramrit — RTM', loc: 'Ouddorp', tag: 'Familie', highlight: true },
-        { time: 'gratis', title: 'Robotfoto-expositie', loc: 'Huis van Delft', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Grootste kerststal van Leiden', loc: 'Leiden', tag: 'Familie', highlight: true },
+        { time: 'doorlopend', title: 'Rijksmuseum van Oudheden — mummies en farao\'s', loc: 'Leiden', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'kidsproof.nl — Den Haag tweede kerstdag', url: 'https://www.kidsproof.nl/denhaag/blog/tweede-kerstdag-uitjes-met-kinderen/' },
-    { label: 'kidsproof.nl — Rotterdam tweede kerstdag', url: 'https://www.kidsproof.nl/rotterdam/blog/tweede-kerstdag-uitjes-met-kinderen/' },
-    { label: 'toerismeinfo.nl — kerstvakantie', url: 'https://toerismeinfo.nl/evenementen/kerstvakantie/' },
+    { label: 'allevents.in — Den Haag', url: 'https://allevents.in/the-hague' },
+    { label: 'rotterdamnightwalk.nl', url: 'https://rotterdamnightwalk.nl/' },
+    { label: 'dagjeweg.nl — Zuid-Holland', url: 'https://www.dagjeweg.nl/zoeken/zuid-holland/27-december-2026' },
   ],
 };
