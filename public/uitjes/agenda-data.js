@@ -5,8 +5,8 @@
  * leest dit bestand uit en rendert het bord.
  */
 window.AGENDA_DATA = {
-  dateLabel: 'Maandag 28 december 2026',
-  updatedAt: '28-12-2026, 07:10',
+  dateLabel: 'Dinsdag 29 december 2026',
+  updatedAt: '29-12-2026, 07:10',
   nextUpdate: 'morgen 07:00',
   sections: [
     {
@@ -14,8 +14,8 @@ window.AGENDA_DATA = {
       name: 'Den Haag',
       accent: 'dh',
       items: [
-        { time: '14:00', title: 'Mees Kees — De Husselrace', loc: 'AFAS Circustheater', tag: 'Familie', highlight: true },
-        { time: '14:00 & 19:30, laatste keer', title: 'De Sneeuwkoningin', loc: 'Amare', tag: 'Familie' },
+        { time: 'doorlopend', title: 'Racesimulator en pitstopchallenge', loc: 'Madurodam', tag: 'Familie', highlight: true },
+        { time: '11:00–16:00', title: 'Dier boetseren — workshop in de Tuinzaal', loc: 'Kunstmuseum Den Haag', tag: 'Familie' },
       ],
     },
     {
@@ -23,8 +23,8 @@ window.AGENDA_DATA = {
       name: 'Rotterdam',
       accent: 'rt',
       items: [
-        { time: '14:00–16:00', title: 'Pietje Bell', loc: 'Jeugdtheater Hofplein', tag: 'Familie', highlight: true },
-        { time: '10:00–17:00', title: 'Kerstvakantieprogramma', loc: 'Kunsthal Rotterdam', tag: 'Familie' },
+        { time: '11:30', title: 'Ontdekkingstocht — winterslaap en trek van dieren', loc: 'Natuurhistorisch Museum Rotterdam', tag: 'Familie', highlight: true },
+        { time: '14:30', title: 'Efteling vertelt... Baron 1898', loc: 'Nieuwe Luxor', tag: 'Familie' },
       ],
     },
     {
@@ -32,14 +32,14 @@ window.AGENDA_DATA = {
       name: 'Rest van Zuid-Holland',
       accent: 'nl',
       items: [
-        { time: 'doorlopend', title: 'CORPUS — reis door het menselijk lichaam', loc: 'Oegstgeest', tag: 'Familie', highlight: true },
-        { time: 'doorlopend', title: 'Speurtocht Staelduinse Bos', loc: 'Hoek van Holland', tag: 'Familie' },
+        { time: '14:00', title: 'LEGO-bouwdag', loc: 'Theater Concordia, Haastrecht', tag: 'Familie', highlight: true },
+        { time: 'doorlopend, t/m 4 januari', title: 'Rijksmuseum Boerhaave — hoe bepalen we wat waar is?', loc: 'Leiden', tag: 'Familie' },
       ],
     },
   ],
   sources: [
-    { label: 'dagjeweg.nl — Den Haag', url: 'https://www.dagjeweg.nl/kalender/den-haag/28-december-2026' },
-    { label: 'uitagendarotterdam.nl', url: 'https://www.uitagendarotterdam.nl/agenda/' },
-    { label: 'dagjeweg.nl — Zuid-Holland kinderen kerstvakantie', url: 'https://www.dagjeweg.nl/kalender/zuid-holland/kinderen/kerstvakantie/28-december-2026' },
+    { label: 'showradar.nl — agenda Den Haag', url: 'https://showradar.nl/agenda/den-haag/2026-12' },
+    { label: 'dagjeweg.nl — Rotterdam', url: 'https://www.dagjeweg.nl/kalender/rotterdam/29-december-2026' },
+    { label: 'dagjeweg.nl — Leiden', url: 'https://www.dagjeweg.nl/kalender/leiden/29-december-2026' },
   ],
 };
